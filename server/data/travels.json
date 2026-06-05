@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Taj Mahal",
+    "location": "Agra, Uttar Pradesh",
+    "description": "A magnificent ivory-white marble mausoleum and UNESCO World Heritage site.",
+    "image": "https://source.unsplash.com/featured/?tajmahal",
+    "highlights": ["Sunrise view", "Mughal architecture", "Gardens"],
+    "price": 15
+  },
+  {
+    "id": 2,
+    "name": "Jaipur Pink City",
+    "location": "Jaipur, Rajasthan",
+    "description": "Historic palaces, forts and vibrant bazaars in Rajasthan's capital.",
+    "image": "https://source.unsplash.com/featured/?jaipur",
+    "highlights": ["Amber Fort", "City Palace", "Local crafts"],
+    "price": 20
+  },
+  {
+    "id": 3,
+    "name": "Kerala Backwaters",
+    "location": "Alleppey, Kerala",
+    "description": "Serene houseboat cruises through palm-fringed canals and lagoons.",
+    "image": "https://source.unsplash.com/featured/?kerala,backwaters",
+    "highlights": ["Houseboat stay", "Coconut groves", "Local cuisine"],
+    "price": 80
+  }
+]
